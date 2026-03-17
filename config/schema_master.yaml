@@ -1,0 +1,11 @@
+# 标准字段定义（最终你要的列）
+columns:
+  - date: 日期
+  - store_name: 门店
+  - product_name: 产品
+  - unit_price: 产品单价
+  - sales_volume: 销量
+  - sales_amount: 销售额
+  - discount_amount: 优惠金额
+  - display_category: 显示分类
+  - category: 分类

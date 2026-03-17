@@ -1,0 +1,7 @@
+# 曝光数据模板
+required_columns:
+  - date
+  - store_name
+  - exposure
+  - clicks
+  - cost

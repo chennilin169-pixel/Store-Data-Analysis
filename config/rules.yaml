@@ -1,0 +1,12 @@
+# 清洗规则（去汇总、去空行、异常阈值等）
+rules:
+  drop_empty_rows: true
+  drop_summary_rows: true # 去除包含“合计”、“总计”的行
+  fill_na:
+    exposure: 0
+    clicks: 0
+    sales: 0
+    cost: 0
+  thresholds:
+    max_exposure: 1000000
+    min_cost: 0

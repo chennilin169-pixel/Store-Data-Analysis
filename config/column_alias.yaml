@@ -1,0 +1,47 @@
+# 表头别名映射（目标字段: [原始字段别名列表]）
+# date: 日期
+date:
+  - 日期
+  # - 归属日期  <-- 移除归属日期映射
+
+# store_name: 门店
+store_name:
+  - 门店
+  - 店铺名称
+
+# product_name: 产品
+product_name:
+  - 商品名称
+  - 产品名称
+  - 菜品名称
+
+# unit_price: 产品单价
+unit_price:
+  - 商品单价
+  - 单价
+
+# sales_volume: 销量
+sales_volume:
+  - 销售量
+  - 销量
+  - 数量
+
+# sales_amount: 销售额
+sales_amount:
+  - 实收净额
+  - 销售额
+  - 实收金额
+
+# discount_amount: 优惠金额
+discount_amount:
+  - 优惠金额
+  - 折扣金额
+
+# display_category: 显示分类
+display_category:
+  - 显示分类
+
+# category: 分类
+category:
+  - 分类
+  - 商品分类

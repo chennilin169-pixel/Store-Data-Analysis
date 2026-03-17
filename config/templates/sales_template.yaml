@@ -1,0 +1,6 @@
+# 销售数据模板
+required_columns:
+  - date
+  - store_name
+  - product_name
+  - sales

@@ -1,0 +1,25 @@
+# ===== data / sensitive =====
+data/
+datasets/
+found/
+inbox/
+output/
+exports/
+
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.numbers
+*.parquet
+*.jsonl
+
+# ===== secrets =====
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# ===== system =====
+.DS_Store

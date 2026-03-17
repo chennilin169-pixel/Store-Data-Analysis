@@ -1,0 +1,8 @@
+# 产品名称映射（可选）
+# standard_name: [alias1, alias2, ...]
+"Product A":
+  - Prod A
+  - PA
+"Product B":
+  - Prod B
+  - PB
